@@ -1,0 +1,1 @@
+# Cohort smoke test target
